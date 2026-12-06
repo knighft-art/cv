@@ -36,6 +36,11 @@ npm install
 npm run dev
 ```
 
+
+## Contact details on the public CV
+
+As of 12/6, 한엽 chose to show his home address and phone number on the public CV. Referee and recommender emails stay excluded.
+
 ## Rights
 
 All rights reserved.
